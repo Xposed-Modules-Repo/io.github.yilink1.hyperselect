@@ -1,6 +1,6 @@
 # HyperSelect
 
-[![Telegram](https://img.shields.io/badge/Telegram-更新频道-2CA5E0?style=flat-square&logo=telegram)](https://t.me/HyperSelect_dev)
+简体中文 | [English](README_en.md)
 
 
 面向 HyperOS 的定制模块，支持调整文本选择菜单、系统分享、打开方式与控制中心磁贴
