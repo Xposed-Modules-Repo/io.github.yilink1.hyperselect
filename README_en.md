@@ -1,6 +1,6 @@
 # HyperSelect
 
-English | [简体中文](README.md)
+English | [简体中文](https://github.com/Yilink1/HyperSelect/blob/main/README.md)
 
 A Xiaomi HyperOS module to customize Text Selection, System Share, Open With dialogs, and Control Center tiles.
 
@@ -42,4 +42,4 @@ A Xiaomi HyperOS module to customize Text Selection, System Share, Open With dia
 
 ## License
 
-[GNU General Public License v3.0](LICENSE)
+[GNU General Public License v3.0](https://github.com/Yilink1/HyperSelect/blob/main/LICENSE)

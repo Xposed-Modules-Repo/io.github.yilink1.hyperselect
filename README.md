@@ -1,6 +1,6 @@
 # HyperSelect
 
-简体中文 | [English](README_en.md)
+简体中文 | [English](https://github.com/Yilink1/HyperSelect/blob/main/README_en.md)
 
 面向 HyperOS 的定制模块，支持调整文本选择菜单、系统分享、打开方式与控制中心磁贴
 
@@ -42,4 +42,4 @@
 
 ## 开源协议
 
-[GNU General Public License v3.0](LICENSE)
+[GNU General Public License v3.0](https://github.com/Yilink1/HyperSelect/blob/main/LICENSE)
